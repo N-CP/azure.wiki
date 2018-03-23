@@ -1,4 +1,4 @@
-Steps to create windows virtual machine on Azure portal
+## Steps to create windows virtual machine on Azure portal
 
 **Step1**: Login to Azure account at https://portal.azure.com
 
@@ -42,7 +42,7 @@ Steps to create windows virtual machine on Azure portal
 
 <kbd>![azurevm9](https://github.com/N-CP/azure/blob/master/azurevm9.jpg)</kbd>
 
-10.Once you done with the setup your virtual  machine is created and it is resides in All resources.
+10.Once you done with the setup, Your virtual  machine is created and it is resides in "**All resources**" option at left hand side window .
 
 <kbd>![azurevm10](https://github.com/N-CP/azure/blob/master/azurevm10.jpg)</kbd>
 

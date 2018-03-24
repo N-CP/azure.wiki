@@ -26,9 +26,15 @@ With the Azure Free Account, eligible customers receive ₹13,300 of credits whi
 
 <kbd>![azac4](https://github.com/N-CP/azure/blob/master/azureac4.jpg)</kbd>
 
-**Step5** : Enter your details in following window
+**Step5** : Enter your details in following window. Put all the information about card details and create your free 
+            account.
 
 <kbd>![azac5](https://github.com/N-CP/azure/blob/master/azureac5.jpg)</kbd>
+
+**Step6** : Once your account created Login to your account and enjoy the services provided by azure.
+
+<kbd>![azac6](https://github.com/N-CP/azure/blob/master/azureac6.jpg)</kbd>
+
 
 
 
